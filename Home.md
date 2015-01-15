@@ -8,14 +8,14 @@ This document allows to have a standard code accross different projects, and hel
 
 The following sections are part of the document:
 
- * [File names](https://github.com/angoca/db2-code-convention/wiki/1.-File-Names)
- * [File format](https://github.com/angoca/db2-code-convention/wiki/2.-File-Format)
- * [File structure](https://github.com/angoca/db2-code-convention/wiki/3.-File-Structure)
- * [Indentation](https://github.com/angoca/db2-code-convention/wiki/4.-Indentation)
+ * [File names](1. File Names)
+ * [File format](2. File Format)
+ * [File structure](3. File Structure)
+ * [Indentation](4. Indentation)
  * [Control structures](5. Control Structures)
  * [Routine calls](6. Routine Calls)
  * [Routine definitions](7. Routine Definitions)
- * [Comments](https://github.com/angoca/db2-code-convention/wiki/8.-Comments)
+ * [Comments](8. Comments)
  * [Header comment block](9. Header Comment Block)
  * [Versioning](10. Versioning)
  * [Naming convention](11. Naming Convention)
