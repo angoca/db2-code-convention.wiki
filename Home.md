@@ -20,3 +20,10 @@ The following sections are part of the document:
  * [Versioning](10. Versioning)
  * [Naming convention](11. Naming Convention)
  * [Examples](12. Examples)
+
+# Acknowledge
+
+This convention was based on the following ones:
+
+ * [Java Code Convention](http://www.oracle.com/technetwork/java/codeconvtoc-136057.html)
+ * [Perl coding standard](http://pear.php.net/manual/en/standards.php)
