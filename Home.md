@@ -11,7 +11,7 @@ The following sections are part of the document:
  * [1. File names](1.-File-Names)
  * [2. File format](2.-File-Format)
  * [3. File structure](3.-File-Structure)
- * [4. Indentation](4.-Indentation)
+ * [4. Lines](4.-Lines)
  * [Control structures](5.-Control-Structures)
  * [Routine calls](6.-Routine-Calls)
  * [Routine definitions](7.-Routine-Definitions)
