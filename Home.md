@@ -8,18 +8,18 @@ This document allows to have a standard code accross different projects, and hel
 
 The following sections are part of the document:
 
- * [File names](1. File Names)
- * [File format](2. File Format)
- * [File structure](3. File Structure)
- * [Indentation](4. Indentation)
- * [Control structures](5. Control Structures)
- * [Routine calls](6. Routine Calls)
- * [Routine definitions](7. Routine Definitions)
- * [Comments](8. Comments)
- * [Header comment block](9. Header Comment Block)
- * [Versioning](10. Versioning)
- * [Naming convention](11. Naming Convention)
- * [Examples](12. Examples)
+ * [File names](1.-File-Names)
+ * [File format](2.-File-Format)
+ * [File structure](3.-File-Structure)
+ * [Indentation](4.-Indentation)
+ * [Control structures](5.-Control-Structures)
+ * [Routine calls](6.-Routine-Calls)
+ * [Routine definitions](7.-Routine-Definitions)
+ * [Comments](8.-Comments)
+ * [Header comment block](9.-Header-Comment-Block)
+ * [Versioning](10.-Versioning)
+ * [Naming convention](11.-Naming-Convention)
+ * [Examples](12.-Examples)
 
 # Acknowledge
 
