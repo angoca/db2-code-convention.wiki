@@ -8,10 +8,10 @@ This document allows to have a standard code accross different projects, and hel
 
 The following sections are part of the document:
 
- * [File names](1.-File-Names)
- * [File format](2.-File-Format)
- * [File structure](3.-File-Structure)
- * [Indentation](4.-Indentation)
+ * [1. File names](1.-File-Names)
+ * [2. File format](2.-File-Format)
+ * [3. File structure](3.-File-Structure)
+ * [4. Indentation](4.-Indentation)
  * [Control structures](5.-Control-Structures)
  * [Routine calls](6.-Routine-Calls)
  * [Routine definitions](7.-Routine-Definitions)
